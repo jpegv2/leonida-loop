@@ -1,0 +1,6 @@
+__pycache__/
+assets/
+exports/
+projects/*.blend
+projects/*.blend1
+logs/

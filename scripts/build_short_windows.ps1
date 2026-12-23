@@ -1,0 +1,2 @@
+# FFmpeg required. Rebuild the 12-second template from four stills.
+ffmpeg -y -loop 1 -t 3 -i assets\slide_01.png -loop 1 -t 3 -i assets\slide_02.png -loop 1 -t 3 -i assets\slide_03.png -loop 1 -t 3 -i assets\slide_04.png -filter_complex "[0:v][1:v][2:v][3:v]concat=n=4:v=1:a=0,fps=30,format=yuv420p[v]" -map "[v]" -c:v libx264 -preset fast -crf 22 -movflags +faststart exports\Leonida_Loop_First_Post.mp4
